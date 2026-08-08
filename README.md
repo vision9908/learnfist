@@ -1,2 +1,2 @@
 # learnfist
-For Basic github concept learning .
+For Basic github concept learning 
